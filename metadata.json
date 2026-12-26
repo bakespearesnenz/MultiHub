@@ -1,0 +1,5 @@
+{
+  "name": "MultiHub",
+  "description": "Persönlicher App-Tresor als Web-App im Stil eines Amazon Fire TV Stick Smart Hubs.",
+  "requestFramePermissions": []
+}
